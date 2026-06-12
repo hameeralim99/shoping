@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoe Store</title>
+    <link rel="stylesheet" href="hm.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>ShoeStore</h1>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="content">
+            <h2>Best Running Shoes</h2>
+            <p>Comfort, Style & Performance in One Place.</p>
+            <button onclick="shopNow()">Shop Now</button>
+        </div>
+    </section>
+
+    <section class="products">
+        <h2>Featured Shoes</h2>
+
+        <div class="product-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Shoe">
+                <h3>Nike Air Max</h3>
+                <p>$120</p>
+                <button onclick="addToCart('Nike Air Max')">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500" alt="Shoe">
+                <h3>Adidas Runner</h3>
+                <p>$99</p>
+                <button onclick="addToCart('Adidas Runner')">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=500" alt="Shoe">
+                <h3>Puma Sport</h3>
+                <p>$89</p>
+                <button onclick="addToCart('Puma Sport')">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
